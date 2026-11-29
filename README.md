@@ -1,80 +1,61 @@
-<div align="center">
+ <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Hey+there%2C+Divyadharshini+here!;Let's+start+building+%E2%9C%A8;ML+Lead+%40+ShiftSafe+AI+(IEEE+CS+Bangalore)" alt="Typing SVG" /></a>
-
-</div>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&pause=1200&color=A78BFA&center=true&vCenter=true&width=700&lines=Hey+there%2C+Divyadharshini+here!;Let's+start+building+%E2%9C%A8;Exploring+Tech%2C+One+Project+at+a+Time" alt="Typing SVG" /></a>
 
 <br>
 
-<div align="center">
-
 [![PES University](https://img.shields.io/badge/PES_University-Computer_Science-7C3AED?style=flat-square&logo=graduation-cap&logoColor=white)](https://pes.edu)
-[![IEEE CS Bangalore](https://img.shields.io/badge/IEEE_CS_Bangalore-IMP_2026-6D28D9?style=flat-square)](https://github.com/divyadharshini-1306)
+[![Interests](https://img.shields.io/badge/Interests-Data_%26_Technology-6D28D9?style=flat-square)](https://github.com/divyadharshini-1306)
 [![Bangalore](https://img.shields.io/badge/Bangalore-India-5B21B6?style=flat-square&logo=google-maps&logoColor=white)](https://github.com/divyadharshini-1306)
 
 </div>
 
 ---
 
-## About
+## About Me
 
-ML/AI student at PES University with a concept-first approach to learning  I prefer to deeply understand the theory before touching implementation. Currently a third-year Computer Science student, leading the ML workstream on **ShiftSafe AI**, an occupational air quality exposure prediction system, as part of the IEEE CS Bangalore Chapter Internship and Mentorship Program 2026.
+I'm a third-year Computer Science student at **PES University**, curious about technology and constantly exploring new areas.
 
+I enjoy understanding concepts, experimenting with ideas, and building projects. Currently exploring **Data Science, Data Analytics, Business Intelligence, and Cloud Technologies**.
 
 ```python
 divyadharshini = {
-    "focus":     ["machine learning", "Web Development", "applied AI"],
-       "open_to":   "Internships · ML collaborations · Open source"
+    "interests": ["Data Science", "Data Analytics", "AI/ML"],
+    "exploring": ["SQL", "Power BI", "AWS", "Cloud Computing"],
+    "open_to": ["Internships", "Collaborations", "Open Source"]
 }
 ```
 
 ---
 
-## Experience
+## Tech Stack
 
-**ML Lead — ShiftSafe AI**
-*IEEE CS Bangalore Chapter — Internship and Mentorship Program (IMP) 2026 · Project ID 105*
-- Leading the ML workstream on a 4-person student team building an occupational air quality exposure prediction system
-- Owned model training, evaluation, ensemble optimization, and transfer learning across 6 notebooks
-- Collaborating with teammates across data pipeline, backend, and frontend, under a faculty mentor
-- Currently driving team handoffs, documentation, and monthly reporting
+**Languages:** Python · C · Java · SQL · JavaScript
 
-<!-- Add more roles/internships here as you take them on -->
+**Data & Analytics:** Pandas · NumPy · Scikit-learn · Power BI
 
+**Machine Learning:** PyTorch · Ensemble Learning · Transfer Learning
 
+**Databases:** MySQL · MongoDB
 
-
-## Tech
+**Cloud & Tools:** AWS · Google Colab · Git · GitHub · VS Code
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=python,c,html,css,js,mongodb,mysql,pytorch,git,github,vscode&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,c,java,html,css,js,mysql,mongodb,pytorch,git,github,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
-
-**Languages** — Python · C · HTML · CSS · JavaScript
-**Databases** — MongoDB · SQL
-**ML & Data** — Scikit-learn · NumPy · Pandas · PyTorch · Ensemble Methods · Transfer Learning
-**Tools** — Google Colab · Git · Render · Vercel
-
-<!--
-  Edit me freely — add/remove anything below.
-  Quick reference for more skillicons.dev icons: https://skillicons.dev (just add the icon name to the i= list above, comma separated)
--->
 
 ---
 
-## GitHub stats
+## GitHub Statistics
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=divyadharshini-1306&show_icons=true&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&icon_color=7C3AED&text_color=C4B5FD&hide_border=false&count_private=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=divyadharshini-1306&show_icons=true&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&icon_color=7C3AED&text_color=C4B5FD&hide_border=false&count_private=true&include_all_commits=true" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyadharshini-1306&layout=compact&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&text_color=C4B5FD&hide_border=false&langs_count=6" />
-
-</div>
-
-<div align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=divyadharshini-1306&show_icons=true&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&icon_color=7C3AED&text_color=C4B5FD&hide_border=false&hide=commits" />
+<br>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=divyadharshini-1306&theme=tokyonight&background=0D0D1A&border=7C3AED&ring=A78BFA&fire=7C3AED&currStreakNum=C4B5FD&sideNums=C4B5FD&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=6D28D9)](https://git.io/streak-stats)
 
@@ -82,17 +63,17 @@ divyadharshini = {
 
 ---
 
-## Contribution
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/divyadharshini-1306/divyadharshini-1306/output/neural-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/divyadharshini-1306/divyadharshini-1306/output/neural-light.svg">
-  <img alt="neural pulse contribution graph" src="https://raw.githubusercontent.com/divyadharshini-1306/divyadharshini-1306/output/neural-dark.svg">
+  <img alt="Neural pulse contribution graph" src="https://raw.githubusercontent.com/divyadharshini-1306/divyadharshini-1306/output/neural-dark.svg">
 </picture>
 
 ---
 
-## Connect
+## Connect With Me
 
 <div align="center">
 
@@ -100,8 +81,8 @@ divyadharshini = {
 
 [![Email](https://img.shields.io/badge/Email-Reach_Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyadharshini.mb.13@gmail.com)
 
-</div>
+<br>
 
-<div align="center">
 <img src="https://komarev.com/ghpvc/?username=divyadharshini-1306&color=7C3AED&style=flat-square&label=Profile+Views" />
+
 </div>
