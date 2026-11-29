@@ -30,7 +30,7 @@ divyadharshini = {
 
 ## Tech Stack
 
-**Languages:** Python · C · Java · SQL · JavaScript
+**Languages:** Python · C · SQL · JavaScript
 
 **Data & Analytics:** Pandas · NumPy · Scikit-learn · Power BI
 
