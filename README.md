@@ -52,8 +52,6 @@ divyadharshini = {
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=divyadharshini-1306&show_icons=true&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&icon_color=7C3AED&text_color=C4B5FD&hide_border=false&count_private=true&include_all_commits=true" />
-
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=divyadharshini-1306&show_icons=true&theme=tokyonight&bg_color=0D0D1A&border_color=7C3AED&title_color=A78BFA&icon_color=7C3AED&text_color=C4B5FD&hide_border=false&hide=commits" />
 <br>
 
