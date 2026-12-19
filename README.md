@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey there, I'm Divyadharshini 👋
+# Hey there, I'm Divyadharshini 
 
 [![PES University](https://img.shields.io/badge/PES_University-Computer_Science-7C3AED?style=flat-square)](https://pes.edu)
 [![Bangalore](https://img.shields.io/badge/Bangalore-India-5B21B6?style=flat-square)](https://github.com/divyadharshini-1306)
